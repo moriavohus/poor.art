@@ -1,0 +1,51 @@
+# Зависимости
+node_modules/
+
+# Локальная сборка dev-сервера (прод-сборка в docs/ коммитится для GitHub Pages)
+dev_build/
+
+# Логи и отчёты
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+report.*.json
+
+# Кэши сборщиков
+.cache/
+.parcel-cache/
+.sass-cache/
+.eslintcache
+.stylelintcache
+
+# Переменные окружения
+.env
+.env.*
+!.env.example
+
+# Служебные файлы ОС
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.thumbs
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Редакторы и IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Временные файлы и патчи
+*.patch
+*.orig
+*.rej
+tmp/
+temp/
