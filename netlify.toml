@@ -1,0 +1,5 @@
+# Сборка webpack складывает готовый сайт в docs/ (эта же папка используется для GitHub Pages).
+# Без publish = "docs" Netlify раздаёт корень репозитория, где нет index.html → "Page not found".
+[build]
+  command = "npm run build"
+  publish = "docs"
